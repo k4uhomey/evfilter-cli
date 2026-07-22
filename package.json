@@ -1,0 +1,19 @@
+{
+  "name": "evfilter-cli",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Build eth_getLogs filters from block windows and topic lists.",
+  "author": "Mateusz Svoboda",
+  "license": "MIT",
+  "bin": {
+    "evfilter": "./src/cli.ts"
+  },
+  "scripts": {
+    "start": "node --experimental-strip-types src/cli.ts",
+    "test": "node --test --experimental-strip-types tests/*.test.ts"
+  },
+  "engines": {
+    "node": ">=22.6"
+  }
+}
